@@ -1,0 +1,34 @@
+{
+  "name": "aquaflow-store",
+  "version": "1.0.0",
+  "description": "Android and web store for water purifiers, dealer orders and service bookings",
+  "scripts": {
+    "test": "node smoke.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "emulators": "firebase emulators:start --only auth,firestore --project demo-aquaflow",
+    "firebase": "vite --mode emulator --port 5174 --strictPort",
+    "seed": "node seed.mjs",
+    "check": "node firebase-test.mjs",
+    "live": "vite --mode live --port 5175 --strictPort",
+    "build:live": "vite build --mode live",
+    "test:payments": "node --test payment.test.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/cli": "^8.7.1",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/push-notifications": "^8.1.3",
+    "firebase": "^13.5.1",
+    "firebase-admin": "^14.7.0",
+    "leaflet": "^1.9.4",
+    "lucide": "^1.94.0",
+    "playwright-core": "^1.66.0",
+    "vite": "^8.4.4"
+  },
+  "devDependencies": {
+    "firebase-tools": "^16.0.0"
+  },
+  "private": true
+}

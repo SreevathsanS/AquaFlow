@@ -1,0 +1,9 @@
+{
+  "appId": "in.aquaflow.store",
+  "appName": "AquaFlow",
+  "webDir": "android-dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": false
+  }
+}

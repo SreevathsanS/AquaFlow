@@ -1,0 +1,44 @@
+node_modules/
+sdk/
+jdk/
+*.zip
+*.log
+.env*
+.demo.json
+dist/
+posts/
+*.apk
+android/local.properties
+google-services.json
+
+
+android-dist/
+*.p12
+*.jks
+*.idsig
+
+# Local credentials, Firebase state and Vercel staging
+.vercel/
+vercel-release/
+.firebase/
+*.pass
+*.pem
+*.keystore
+*.key
+*.env
+backend.json
+test-accounts*.json*
+*service-account*.json
+*firebase-adminsdk*.json
+razorpay-test.json
+!.env.example
+# Machine-specific live checks and launchers
+/admin-check.mjs
+/android-check.mjs
+/hosted*.mjs
+/live-check.mjs
+/map-check.mjs
+/payment-ui.mjs
+/verify-live.mjs
+/Start Live.cmd
+/Start Demo.cmd
